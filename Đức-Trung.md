@@ -1,3 +1,4 @@
+# DNS RIÊNG TƯ DỰA TRÊN NỀN TẢNG CLOUDFLARE ZERO TRUST#
 ##### Lợi ích khi dùng DNS hoặc VPN:
 * Mã hoá bảo mật giúp bạn an toàn hơn trên không gian mạng internet.
 * Chặn quảng cáo, theo dõi, mã độc, lừa đảo, cờ bạc...
